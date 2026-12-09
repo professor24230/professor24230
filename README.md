@@ -16,7 +16,7 @@
 ---
 
 ## 📫 Connect with Me
-- LinkedIn: [linkedin.com/in/irfan-ullah](https://linkedin.com/in/irfan-ullah)
+- LinkedIn: [[linkedin.com/in/irfan-ullah](https://linkedin.com/in/irfan-ullah)](https://www.linkedin.com/in/irfan-ullah-876444455/)
 - GitHub: professor24230
 
 *"The quieter you become, the more you are able to hear."*
