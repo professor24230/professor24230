@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Irfan Ullah 👋
+### CS Student (6th Semester) | Cybersecurity & Ethical Hacking Enthusiast
 
-<!--
-**professor24230/professor24230** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Studying Computer Science at Abasyn University
+- 🛡️ Passionate about Ethical Hacking, Penetration Testing & Network Security
+- 💻 Practicing on TryHackMe, Hack The Box, and writing Python scripts
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills & Technologies
+- Operating Systems: Kali Linux, Windows
+- Security & Pentesting: Nmap, Wireshark, Burp Suite, Metasploit, Bash Scripting
+- Programming: Python, Bash, Linux Scripting ,java ,javascript
+- Core Interests: offensive security, Web App Pentesting, Threat Analysis
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: [linkedin.com/in/irfan-ullah](https://linkedin.com/in/irfan-ullah)
+- GitHub: professor24230
+
+*"The quieter you become, the more you are able to hear."*
